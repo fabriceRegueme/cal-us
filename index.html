@@ -31,12 +31,13 @@ input:focus-visible,select:focus-visible,button:focus-visible,summary:focus-visi
 .week summary{cursor:pointer;padding:14px 16px;display:flex;justify-content:space-between;gap:12px;align-items:baseline;list-style:none}
 .week summary::-webkit-details-marker{display:none}
 .week h2{font-size:1.08rem;margin:0;font-weight:600}
-.week small{color:var(--mute);white-space:nowrap}
+.week summary small{color:var(--mute);white-space:nowrap}
 .week.bilan{border-color:var(--hi);border-width:2px}
 ul{list-style:none;margin:0;padding:0 16px 14px}
 li{border-top:1px solid var(--line);padding:11px 0}
 li label{flex-direction:row;gap:12px;align-items:flex-start;color:var(--ink);font-size:1rem}
 li input{width:22px;height:22px;margin-top:2px;accent-color:var(--acc);flex:none}
+li span{min-width:0}
 li span em{display:block;font-style:normal;font-weight:600}
 li span small{color:var(--mute);font-size:.9rem}
 li input:checked+span{opacity:.55}
@@ -50,7 +51,7 @@ button{font:inherit;background:var(--acc);color:var(--on);border:0;border-radius
 <h1>Mon calendrier de langue</h1>
 <p class="sub">12 semaines, 3 séances par semaine, moins de 3 h au total. Choisissez votre langue et votre niveau, puis cochez les séances au fil du temps.</p>
 <div class="ctrl">
-<label>Langue à apprendre<input id="lang" value="Anglais" maxlength="30"></label>
+<label>Langue à apprendre<input id="lang" value="Anglais américain" maxlength="30"></label>
 <label>Niveau actuel<select id="lvl"><option value="A">Débutant (A1–A2)</option><option value="B">Intermédiaire (B1–B2)</option></select></label>
 <label>Début (lundi conseillé)<input id="start" type="date"></label>
 </div>
@@ -64,15 +65,15 @@ var T={A:["Se présenter","Nombres, heure et dates","Famille et proches","B","Ma
 B:["Donner son avis","Raconter au passé","Voyager","B","Comprendre l’actualité","Travail et réunions","Santé et bien-être","B","Exprimer l’hypothèse","Culture et médias","Débattre d’un sujet","B"]};
 var S=[{m:40,t:"Vocabulaire",d:function(t){return "Apprenez 10 mots ou expressions sur « "+t+" » avec des cartes à répétition espacée, puis révisez les anciennes."},
  b:"Faites le point sur les cartes du mois : retravaillez celles que vous ratez encore."},
-{m:50,t:"Écoute",d:function(t){return "Un audio ou une vidéo courte sur « "+t+" » : écoutez deux fois, notez 5 phrases utiles, répétez-les à voix haute."},
+{m:50,t:"Écoute",d:function(t){return "Un audio ou une vidéo courte en accent américain (podcast, YouTube, série) sur « "+t+" » : écoutez deux fois, notez 5 phrases utiles, répétez-les à voix haute."},
  b:"Réécoutez un contenu des semaines passées, sans sous-titres, et vérifiez ce que vous comprenez maintenant."},
 {m:50,t:"Parler ou écrire",d:function(t){return "10 minutes à l’oral (message vocal ou échange) ou à l’écrit sur « "+t+" », puis corrigez avec un outil ou un partenaire."},
  b:"Parlez 15 minutes en reprenant les thèmes du mois, puis notez les trois points qui vous bloquent."}];
-var $=function(i){return document.getElementById(i)},st={lang:"Anglais",lvl:"A",start:"",done:{}};
+var $=function(i){return document.getElementById(i)},st={lang:"Anglais américain",lvl:"A",start:"",done:{}};
 try{var s=JSON.parse(localStorage.getItem("cl1")||"null");if(s)st=Object.assign(st,s)}catch(e){}
 function save(){try{localStorage.setItem("cl1",JSON.stringify(st))}catch(e){}}
 function mon(){var d=new Date();d.setDate(d.getDate()+((8-d.getDay())%7||7));return d.toISOString().slice(0,10)}
-if(!st.start)st.start=mon();
+if(st.lang==="Anglais")st.lang="Anglais américain";if(!st.start)st.start=mon();
 $("lang").value=st.lang;$("lvl").value=st.lvl;$("start").value=st.start;
 var op={};
 function fmt(d){return d.toLocaleDateString("fr-FR",{day:"numeric",month:"short"})}
