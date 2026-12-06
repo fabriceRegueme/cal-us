@@ -3,144 +3,105 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Semaine 2 : Nombres, heure et dates en anglais américain</title>
+<title>Mon calendrier de langue</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&display=swap">
 <style>
-:root{--bg:#EFF3F1;--card:#fff;--ink:#14282B;--mute:#566B6E;--line:#CBD8D6;--acc:#0E5A5A;--on:#fff;--pr:#FBEBC8;--prt:#6A4300;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101A1C;--card:#192629;--ink:#E6F0EE;--mute:#9DB3B1;--line:#2C4144;--acc:#5CC4BA;--on:#0B1517;--pr:#3B3017;--prt:#F3CE80;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#101A1C;--card:#192629;--ink:#E6F0EE;--mute:#9DB3B1;--line:#2C4144;--acc:#5CC4BA;--on:#0B1517;--pr:#3B3017;--prt:#F3CE80;color-scheme:dark}
-html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+:root{--bg:#EFF3F1;--card:#FFFFFF;--ink:#14282B;--mute:#566B6E;--line:#CBD8D6;--acc:#0E5A5A;--on:#FFFFFF;--hi:#E8A83A;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101A1C;--card:#192629;--ink:#E6F0EE;--mute:#9DB3B1;--line:#2C4144;--acc:#5CC4BA;--on:#0B1517;--hi:#F0B950;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#101A1C;--card:#192629;--ink:#E6F0EE;--mute:#9DB3B1;--line:#2C4144;--acc:#5CC4BA;--on:#0B1517;--hi:#F0B950;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:"Bricolage Grotesque",system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.55}
-main{max-width:760px;margin:0 auto;padding:28px 18px 60px}
-h1{font-size:clamp(1.9rem,6vw,2.8rem);font-weight:800;line-height:1.08;margin:0 0 8px;letter-spacing:-.02em}
-h2{font-size:1.5rem;margin:40px 0 4px;font-weight:800}
-h3{font-size:1.08rem;margin:24px 0 8px}
-p{margin:6px 0 10px;max-width:64ch}
-a{color:var(--acc)}
-.sub{color:var(--mute)}
-nav{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0 0}
-nav a{border:1px solid var(--line);background:var(--card);border-radius:20px;padding:6px 14px;text-decoration:none}
-.k{display:inline-block;background:var(--pr);color:var(--prt);border-radius:6px;padding:1px 8px;font-weight:600}
-.row{display:grid;grid-template-columns:1fr auto;gap:2px 10px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin-bottom:8px}
-.row b{font-size:1.05rem}
-.row .fr{grid-column:1;color:var(--mute);font-size:.92rem}
-.row .k{grid-column:1;justify-self:start;margin-top:2px}
-.row button{grid-row:1/4;grid-column:2}
-button{font:inherit;cursor:pointer;color:inherit}
-.ear{background:var(--acc);color:var(--on);border:0;border-radius:8px;padding:8px 12px}
-:focus-visible{outline:3px solid #E8A83A;outline-offset:2px}
-.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(128px,1fr));gap:8px}
-.g button{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 10px;text-align:center}
-.g b{display:block;font-size:1.05rem}
-.g span{color:var(--prt);background:var(--pr);border-radius:5px;padding:0 6px;font-size:.88rem}
-.tip{background:var(--card);border-left:4px solid var(--acc);border-radius:6px;padding:10px 14px;margin:10px 0}
-.tpl{background:var(--card);border:1px dashed var(--acc);border-radius:10px;padding:14px;font-size:1.05rem}
-ul.pl{padding-left:20px}
-ul.pl li{margin-bottom:6px}
-details{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin-bottom:8px}
-summary{cursor:pointer;font-weight:600}
-.chk label{display:flex;gap:10px;align-items:flex-start;margin:8px 0}
-.chk input{width:22px;height:22px;accent-color:var(--acc);flex:none}
-.top{display:flex;gap:8px;flex-wrap:wrap;align-items:flex-start;margin:0 0 18px}.top>a,.top summary{white-space:nowrap;border:1px solid var(--line);background:var(--card);border-radius:20px;padding:6px 14px;text-decoration:none;color:var(--acc);cursor:pointer;list-style:none;display:block}.top summary::-webkit-details-marker{display:none}.top>a[aria-current],.dd[data-cur] summary{background:var(--acc);color:var(--on)}.dd{position:relative}.dd ul{position:absolute;z-index:20;left:0;top:calc(100% + 6px);margin:0;padding:6px;list-style:none;min-width:270px;max-height:60vh;overflow-y:auto;background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,.18)}.dd li{margin:0}.dd li a,.dd li span{display:block;border-radius:8px;padding:8px 10px;color:var(--ink);text-decoration:none;white-space:nowrap}.dd li a:hover{background:var(--pr)}.dd li span{color:var(--mute)}.dd li a[aria-current]{background:var(--acc);color:var(--on)}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Bricolage Grotesque",system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.5}
+main{max-width:760px;margin:0 auto;padding:28px 18px 56px}
+h1{font-size:clamp(1.9rem,6vw,2.8rem);font-weight:800;line-height:1.08;margin:0 0 6px;letter-spacing:-.02em}
+.sub{color:var(--mute);margin:0 0 22px;max-width:56ch}
+.ctrl{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin-bottom:22px}
+label{display:flex;flex-direction:column;gap:4px;font-size:.88rem;color:var(--mute)}
+input,select{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:9px 10px}
+input:focus-visible,select:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--hi);outline-offset:2px}
+.frise{display:grid;grid-template-columns:repeat(12,1fr);gap:5px;margin:6px 0 8px}
+.frise a{height:34px;border-radius:6px;border:1px solid var(--line);background:var(--card);position:relative;overflow:hidden;display:block}
+.frise a i{position:absolute;left:0;bottom:0;width:100%;background:var(--acc);height:0;transition:height .3s}
+.frise a.done{border-color:var(--hi)}
+.frise a.done i{background:var(--hi)}
+.stat{color:var(--mute);font-size:.92rem;margin:0 0 26px}
+.stat b{color:var(--ink)}
+.week{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:12px}
+.week summary{cursor:pointer;padding:14px 16px;display:flex;justify-content:space-between;gap:12px;align-items:baseline;list-style:none}
+.week summary::-webkit-details-marker{display:none}
+.week h2{font-size:1.08rem;margin:0;font-weight:600}
+.week summary small{color:var(--mute);white-space:nowrap}
+.week.bilan{border-color:var(--hi);border-width:2px}
+ul{list-style:none;margin:0;padding:0 16px 14px}
+li{border-top:1px solid var(--line);padding:11px 0}
+li label{flex-direction:row;gap:12px;align-items:flex-start;color:var(--ink);font-size:1rem}
+li input{width:22px;height:22px;margin-top:2px;accent-color:var(--acc);flex:none}
+li span{min-width:0}
+li span em{display:block;font-style:normal;font-weight:600}
+li span small{color:var(--mute);font-size:.9rem}
+li input:checked+span{opacity:.55}
+.note{margin-top:26px;color:var(--mute);font-size:.9rem;max-width:62ch}
+button{font:inherit;background:var(--acc);color:var(--on);border:0;border-radius:8px;padding:9px 14px;cursor:pointer}
+.top{display:flex;gap:8px;flex-wrap:wrap;align-items:flex-start;margin:0 0 18px}.top>a,.top summary{white-space:nowrap;border:1px solid var(--line);background:var(--card);border-radius:20px;padding:6px 14px;text-decoration:none;color:var(--acc);cursor:pointer;list-style:none;display:block}.top summary::-webkit-details-marker{display:none}.top>a[aria-current],.dd[data-cur] summary{background:var(--acc);color:var(--on)}.dd{position:relative}.dd ul{position:absolute;z-index:20;left:0;top:calc(100% + 6px);margin:0;padding:6px;min-width:270px;max-height:60vh;overflow-y:auto;background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,.18)}.dd li{border:0;padding:0}.dd li a,.dd li span{display:block;border-radius:8px;padding:8px 10px;color:var(--ink);white-space:nowrap}.dd li a:hover{background:var(--hi)}.dd li span{color:var(--mute)}.dd li a[aria-current]{background:var(--acc);color:var(--on)}li a{color:var(--acc);font-weight:600}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
 <main>
-<div class="top" role="navigation" aria-label="Menu du cours"><a href="https://claude.ai/artifact/5NG8NgXpuKQUXktzjpfVF6" target="_blank" rel="noopener">Accueil</a><details class="dd" data-cur><summary>Semaine 2 ▾</summary><ul><li><a href="https://claude.ai/artifact/TCYUttfy7ot4aY3YU6TzkH" target="_blank" rel="noopener">Semaine 1 : Se présenter</a></li><li><a href="https://claude.ai/artifact/Bw7Ss1k6UvwRvLsNkzbKi5" aria-current="page">Semaine 2 : Nombres, heure et dates</a></li><li><span>Semaine 3 : Famille et proches (bientôt)</span></li><li><span>Semaine 4 : Bilan du mois (bientôt)</span></li><li><span>Semaine 5 : Manger et commander (bientôt)</span></li><li><span>Semaine 6 : Se déplacer (bientôt)</span></li><li><span>Semaine 7 : Faire des achats (bientôt)</span></li><li><span>Semaine 8 : Bilan du mois (bientôt)</span></li><li><span>Semaine 9 : Routine quotidienne (bientôt)</span></li><li><span>Semaine 10 : Travail et études (bientôt)</span></li><li><span>Semaine 11 : Loisirs et projets (bientôt)</span></li><li><span>Semaine 12 : Bilan du mois (bientôt)</span></li></ul></details></div>
-<h1>Semaine 2 : Nombres, heure et dates</h1>
-<p class="sub">Anglais américain, niveau débutant. 3 séances, 2 h 20 au total. Objectif : donner l’heure, une date et un numéro sans hésiter. <a href="https://claude.ai/artifact/TCYUttfy7ot4aY3YU6TzkH">Revoir la semaine 1</a></p>
-<p>La ligne <span class="k">ambrée</span> donne la prononciation lue comme en français (« th » = souffle, langue entre les dents ; « dh » = son vibré). Touchez un mot ou un bouton pour l’écouter, si votre appareil a une voix anglaise.</p>
-<nav><a href="#s1">1. Vocabulaire</a><a href="#s2">2. Écoute</a><a href="#s3">3. Parler ou écrire</a><a href="#bilan">Quiz et bilan</a></nav>
-
-<h2 id="s1">Séance 1 : Vocabulaire (40 min)</h2>
-<p>Commencez par 5 minutes de révision des cartes de la semaine 1, puis apprenez les blocs ci-dessous. Créez 10 nouvelles cartes avec ce qui vous résiste.</p>
-<h3>Les nombres de 0 à 20</h3>
-<div class="g" id="n1"></div>
-<h3>Les dizaines et au-delà</h3>
-<div class="g" id="n2"></div>
-<div class="tip"><b>Piège classique.</b> <i>Thirteen</i> (theur-<b>tîn</b>) et <i>thirty</i> (<b>theur</b>-di) ne se distinguent que par l’accent : sur la fin pour <i>-teen</i>, sur le début pour <i>-ty</i>. Il n’y a ni « soixante-dix » ni « quatre-vingts » : on dit <i>seventy</i>, <i>eighty</i>, et on forme <i>twenty-one</i> (twèn-di weun).</div>
-<h3>L’heure</h3>
-<div id="hr"></div>
-<div class="tip">Aux États-Unis, on utilise l’horloge de 12 heures avec <i>a.m.</i> (matin) et <i>p.m.</i> (après-midi et soir). Pour 15 h, on dit <i>3 p.m.</i>, pas « 15h ».</div>
-<h3>Les jours et les mois</h3>
-<div class="g" id="jr"></div>
-<br>
-<div class="g" id="ms"></div>
-<p>Les jours et les mois prennent toujours une majuscule en anglais.</p>
-<h3>Les dates</h3>
-<div class="tip"><b>Attention au format américain.</b> Le mois vient avant le jour : <b>12/07/2026</b> se lit <i>December seventh, twenty twenty-six</i>, c’est-à-dire le 7 décembre. En France, ce serait le 12 juillet.</div>
-<div class="g" id="od"></div>
-<br>
-<div id="dt"></div>
-<p>Pour les prépositions : <b>at</b> + heure (<i>at three</i>), <b>on</b> + jour ou date (<i>on Monday</i>, <i>on March 5th</i>), <b>in</b> + mois ou année (<i>in March</i>, <i>in 2026</i>).</p>
-
-<h2 id="s2">Séance 2 : Écoute (50 min)</h2>
-<p>Déroulé : 10 min d’écoute globale (cherchez « American English numbers and time beginner » sur YouTube), 10 min avec le texte, 20 min de répétition en écho, 10 min d’enregistrement. Bonus : écoutez une vidéo en notant seulement les nombres que vous entendez.</p>
-<h3>Le dialogue du jour</h3>
-<div id="dia"></div>
-<h3>Ce qu’il faut remarquer à l’oral</h3>
-<ul class="pl">
-<li>Le <b>t</b> entre deux voyelles ou après un « n » devient un petit « d » : <i>twenty</i> sonne « twèn-di », <i>later</i> « lé-deur ».</li>
-<li><i>Fifteen</i> (fif-<b>tîn</b>) et <i>fifty</i> (<b>fif</b>-di) : c’est l’accent qui fait la différence, comme pour thirteen et thirty.</li>
-<li>Les années se disent en deux paires : 2026 = <i>twenty twenty-six</i> (twèn-di twèn-di siks).</li>
-<li>Le numéro de téléphone se lit chiffre par chiffre, et le zéro se dit souvent <i>oh</i> (ô) : 555-0123 = <i>five five five, oh one two three</i>.</li>
-</ul>
-
-<h2 id="s3">Séance 3 : Parler ou écrire (50 min)</h2>
-<h3>1. Écrire votre routine (10 min)</h3>
-<div class="tpl">Today is <b>___</b>. My birthday is on <b>___</b>. On weekdays, I wake up at <b>___</b> and I start work at <b>___</b>. My phone number is <b>___</b>.<br><span class="k">Tou-dé iz ___. Maï beurth-dé iz on ___. On wik-déz, aï wéïk eup at ___ and aï start weurk at ___. Maï fôn neum-beur iz ___.</span></div>
-<h3>2. S’entraîner, s’enregistrer, jouer la conversation (40 min)</h3>
-<ul class="pl">
-<li>15 min : lisez votre texte 5 fois, puis dites-le sans regarder.</li>
-<li>10 min : faites un message vocal de 30 à 45 secondes et notez deux points à améliorer.</li>
-<li>15 min : répondez à voix haute aux questions ci-dessous.</li>
-</ul>
-<div id="qs"></div>
-<h3>Erreurs fréquentes des francophones</h3>
-<ul class="pl">
-<li>❌ <i>It’s 3 hours.</i> ✅ <i>It’s 3 o’clock.</i></li>
-<li>❌ <i>The 7 of December.</i> ✅ <i>December 7th.</i> (le mois d’abord)</li>
-<li>❌ <i>I have a meeting in Monday.</i> ✅ <i>I have a meeting on Monday.</i></li>
-<li>❌ <i>monday, march.</i> ✅ <i>Monday, March.</i> (majuscules)</li>
-<li>❌ <i>See you at 15h.</i> ✅ <i>See you at 3 p.m.</i></li>
-</ul>
-
-<h2 id="bilan">Mini-quiz et bilan</h2>
-<p>Essayez de répondre à voix haute, puis ouvrez la réponse.</p>
-<div id="quiz"></div>
-<h3>Checklist de la semaine</h3>
-<div class="chk" id="chk"></div>
+<div class="top" role="navigation" aria-label="Menu du cours"><a href="https://claude.ai/artifact/5NG8NgXpuKQUXktzjpfVF6" aria-current="page">Accueil</a><details class="dd"><summary>Semaines ▾</summary><ul><li><a href="https://claude.ai/artifact/TCYUttfy7ot4aY3YU6TzkH" target="_blank" rel="noopener">Semaine 1 : Se présenter</a></li><li><a href="https://claude.ai/artifact/Bw7Ss1k6UvwRvLsNkzbKi5" target="_blank" rel="noopener">Semaine 2 : Nombres, heure et dates</a></li><li><span>Semaine 3 : Famille et proches (bientôt)</span></li><li><span>Semaine 4 : Bilan du mois (bientôt)</span></li><li><span>Semaine 5 : Manger et commander (bientôt)</span></li><li><span>Semaine 6 : Se déplacer (bientôt)</span></li><li><span>Semaine 7 : Faire des achats (bientôt)</span></li><li><span>Semaine 8 : Bilan du mois (bientôt)</span></li><li><span>Semaine 9 : Routine quotidienne (bientôt)</span></li><li><span>Semaine 10 : Travail et études (bientôt)</span></li><li><span>Semaine 11 : Loisirs et projets (bientôt)</span></li><li><span>Semaine 12 : Bilan du mois (bientôt)</span></li></ul></details></div>
+<h1>Mon calendrier de langue</h1>
+<p class="sub">12 semaines, 3 séances par semaine, moins de 3 h au total. Choisissez votre langue et votre niveau, puis cochez les séances au fil du temps.</p>
+<div class="ctrl">
+<label>Langue à apprendre<input id="lang" value="Anglais américain" maxlength="30"></label>
+<label>Niveau actuel<select id="lvl"><option value="A">Débutant (A1–A2)</option><option value="B">Intermédiaire (B1–B2)</option></select></label>
+<label>Début (lundi conseillé)<input id="start" type="date"></label>
+</div>
+<div class="frise" id="frise" aria-label="Progression par semaine"></div>
+<p class="stat" id="stat"></p>
+<div id="weeks"></div>
+<p class="note">Rythme type : 40 min de vocabulaire, 50 min d’écoute, 50 min pour parler ou écrire, soit 2 h 20, plus trois révisions de 10 min si vous avez un peu de marge. Les semaines 4, 8 et 12 sont des bilans. <button id="reset" type="button">Tout décocher</button></p>
 </main>
 <script>
-var N1=[["0","zero","zi-rô"],["1","one","weun"],["2","two","tou"],["3","three","thri"],["4","four","for"],["5","five","faïv"],["6","six","siks"],["7","seven","sè-veun"],["8","eight","éït"],["9","nine","naïn"],["10","ten","tèn"],["11","eleven","i-lè-veun"],["12","twelve","twèlv"],["13","thirteen","theur-tîn"],["14","fourteen","for-tîn"],["15","fifteen","fif-tîn"],["16","sixteen","siks-tîn"],["17","seventeen","sè-veun-tîn"],["18","eighteen","éï-tîn"],["19","nineteen","naïn-tîn"],["20","twenty","twèn-di"]];
-var N2=[["30","thirty","theur-di"],["40","forty","for-di"],["50","fifty","fif-di"],["60","sixty","siks-ti"],["70","seventy","sè-veun-di"],["80","eighty","éï-di"],["90","ninety","naïn-di"],["100","a hundred","eu heun-dreud"],["1,000","a thousand","eu thaou-zeund"],["2026","twenty twenty-six","twèn-di twèn-di siks"]];
-var H=[["What time is it?","quelle heure est-il ?","wat taïm iz it"],["It’s three o’clock.","il est 3 heures","its thri eu-klak"],["It’s a quarter after three.","3 h 15","its eu kwor-teur af-teur thri"],["It’s three thirty. / half past three.","3 h 30","its thri theur-di / haf past thri"],["It’s a quarter to four.","3 h 45","its eu kwor-teur tou for"],["It’s noon. / It’s midnight.","midi / minuit","its noun / mid-naït"],["I wake up at 7 a.m.","je me réveille à 7 h du matin","aï wéïk eup at sè-veun éï èm"],["The class starts at 4 p.m.","le cours commence à 16 h","dhe klass starts at for pî èm"]];
-var J=[["Monday","meun-dé"],["Tuesday","tiouz-dé"],["Wednesday","wènz-dé"],["Thursday","theurz-dé"],["Friday","fraï-dé"],["Saturday","sa-deur-dé"],["Sunday","seun-dé"]];
-var M=[["January","djan-iou-è-ri"],["February","fèb-rou-è-ri"],["March","martch"],["April","éï-pril"],["May","méï"],["June","djoun"],["July","djou-laï"],["August","o-gueust"],["September","sèp-tèm-beur"],["October","ok-tô-beur"],["November","nô-vèm-beur"],["December","di-sèm-beur"]];
-var O=[["1st","first","feurst"],["2nd","second","sè-keund"],["3rd","third","theurd"],["4th","fourth","forth"],["5th","fifth","fifth"],["10th","tenth","tènth"],["21st","twenty-first","twèn-di feurst"]];
-var T=[["What’s the date today?","quelle est la date aujourd’hui ?","wats dhe déït tou-dé"],["It’s December seventh.","on est le 7 décembre","its di-sèm-beur sè-veunth"],["What day is it?","quel jour on est ?","wat dé iz it"],["When is your birthday?","c’est quand, ton anniversaire ?","wèn iz yor beurth-dé"],["My birthday is on March fifth.","mon anniversaire est le 5 mars","maï beurth-dé iz on martch fifth"]];
-var D=[["Anna","Excuse me, what time is it?","Ik-skiouz mi, wat taïm iz it ?"],["Ben","It’s a quarter after three.","Its eu kwor-teur af-teur thri."],["Anna","Thanks! What time does the class start?","Thanks ! Wat taïm deuz dhe klass start ?"],["Ben","At four thirty.","At for theur-di."],["Anna","And what’s the date today?","And wats dhe déït tou-dé ?"],["Ben","It’s December seventh.","Its di-sèm-beur sè-veunth."],["Anna","Oh, my birthday is next week! It’s on December fourteenth.","Ô, maï beurth-dé iz nèkst wîk ! Its on di-sèm-beur for-tînth."],["Ben","Happy early birthday!","Ha-pi eur-li beurth-dé !"]];
-var Q=[["What time is it?","wat taïm iz it"],["What’s the date today?","wats dhe déït tou-dé"],["When is your birthday?","wèn iz yor beurth-dé"],["What time do you wake up?","wat taïm dou iou wéïk eup"],["What’s your phone number?","wats yor fôn neum-beur"]];
-var Z=[["Comment dit-on « Il est trois heures et quart » ?","It’s a quarter after three. (its eu kwor-teur af-teur thri)"],["Comment lit-on 12/07/2026 aux États-Unis ?","December seventh, twenty twenty-six. (di-sèm-beur sè-veunth, twèn-di twèn-di siks)"],["Quelle différence entre thirteen et thirty ?","Thirteen : accent sur la fin (theur-tîn). Thirty : accent sur le début (theur-di)."],["Comment dit-on « Mon anniversaire est le 5 mars » ?","My birthday is on March fifth. (maï beurth-dé iz on martch fifth)"],["Comment dit-on « Il est midi » ?","It’s noon. (its noun)"],["Comment dit-on « Le cours commence à 16 h 30 » ?","The class starts at four thirty p.m. (dhe klass starts at for theur-di pî èm)"]];
-var C=["J’ai révisé mes cartes de la semaine 1","Je compte de 0 à 100 sans hésiter","Je donne l’heure en anglais (3 façons)","Je lis une date au format américain","Je me suis enregistré(e) en parlant de ma routine","Je réponds aux 5 questions sans notes"];
-function e(s){return s.replace(/"/g,"&quot;")}
-function say(t){try{var u=new SpeechSynthesisUtterance(t);u.lang="en-US";u.rate=.85;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(x){}}
-function $(i){return document.getElementById(i)}
-function cell(t,b,p){return '<button type="button" data-t="'+e(t)+'" aria-label="Écouter : '+e(t)+'"><b>'+b+'</b><span>'+p+'</span></button>'}
-function rows(a,m){return a.map(function(v){return '<div class="row"><b>'+v[0]+'</b><span class="fr">'+v[1]+'</span><span class="k">'+v[2]+'</span><button class="ear" type="button" data-t="'+e(v[0].split(" / ")[0])+'" aria-label="Écouter : '+e(v[0])+'">Écouter</button></div>'}).join("")}
-function nm(a){return a.map(function(v){return cell(v[1],v[0]+" · "+v[1],v[2])}).join("")}
-function dn(a){return a.map(function(v){return cell(v[0],v[0],v[1])}).join("")}
-$("n1").innerHTML=nm(N1);$("n2").innerHTML=nm(N2);$("od").innerHTML=nm(O);
-$("jr").innerHTML=dn(J);$("ms").innerHTML=dn(M);
-$("hr").innerHTML=rows(H);$("dt").innerHTML=rows(T);$("qs").innerHTML=rows(Q.map(function(q){return [q[0],"",q[1]]}));
-$("dia").innerHTML=D.map(function(d){return '<div class="row"><b>'+d[0]+' : '+d[1]+'</b><span class="k">'+d[2]+'</span><button class="ear" type="button" data-t="'+e(d[1])+'" aria-label="Écouter : '+e(d[1])+'">Écouter</button></div>'}).join("");
-$("quiz").innerHTML=Z.map(function(z,i){return '<details><summary>'+(i+1)+'. '+z[0]+'</summary><p>'+z[1]+'</p></details>'}).join("");
-var sv={};try{sv=JSON.parse(localStorage.getItem("s2chk")||"{}")}catch(x){}
-$("chk").innerHTML=C.map(function(c,i){return '<label><input type="checkbox" data-i="'+i+'"'+(sv[i]?" checked":"")+'><span>'+c+'</span></label>'}).join("");
-$("chk").addEventListener("change",function(ev){sv[ev.target.getAttribute("data-i")]=ev.target.checked;try{localStorage.setItem("s2chk",JSON.stringify(sv))}catch(x){}});
-document.addEventListener("click",function(ev){var b=ev.target.closest("button[data-t]");if(b)say(b.getAttribute("data-t"))});
+var T={A:["Se présenter","Nombres, heure et dates","Famille et proches","B","Manger et commander","Se déplacer","Faire des achats","B","Routine quotidienne","Travail et études","Loisirs et projets","B"],
+B:["Donner son avis","Raconter au passé","Voyager","B","Comprendre l’actualité","Travail et réunions","Santé et bien-être","B","Exprimer l’hypothèse","Culture et médias","Débattre d’un sujet","B"]};
+var S=[{m:40,t:"Vocabulaire",d:function(t){return "Apprenez 10 mots ou expressions sur « "+t+" » avec des cartes à répétition espacée, puis révisez les anciennes."},
+ b:"Faites le point sur les cartes du mois : retravaillez celles que vous ratez encore."},
+{m:50,t:"Écoute",d:function(t){return "Un audio ou une vidéo courte en accent américain (podcast, YouTube, série) sur « "+t+" » : écoutez deux fois, notez 5 phrases utiles, répétez-les à voix haute."},
+ b:"Réécoutez un contenu des semaines passées, sans sous-titres, et vérifiez ce que vous comprenez maintenant."},
+{m:50,t:"Parler ou écrire",d:function(t){return "10 minutes à l’oral (message vocal ou échange) ou à l’écrit sur « "+t+" », puis corrigez avec un outil ou un partenaire."},
+ b:"Parlez 15 minutes en reprenant les thèmes du mois, puis notez les trois points qui vous bloquent."}];
+var $=function(i){return document.getElementById(i)},st={lang:"Anglais américain",lvl:"A",start:"",done:{}};
+try{var s=JSON.parse(localStorage.getItem("cl1")||"null");if(s)st=Object.assign(st,s)}catch(e){}
+function save(){try{localStorage.setItem("cl1",JSON.stringify(st))}catch(e){}}
+function mon(){var d=new Date();d.setDate(d.getDate()+((8-d.getDay())%7||7));return d.toISOString().slice(0,10)}
+if(st.lang==="Anglais")st.lang="Anglais américain";if(!st.start)st.start=mon();
+$("lang").value=st.lang;$("lvl").value=st.lvl;$("start").value=st.start;
+var op={},LES={0:"https://claude.ai/artifact/TCYUttfy7ot4aY3YU6TzkH",1:"https://claude.ai/artifact/Bw7Ss1k6UvwRvLsNkzbKi5"};
+function fmt(d){return d.toLocaleDateString("fr-FR",{day:"numeric",month:"short"})}
+function render(){
+ var h="",f="",tot=0,ok=0,mins=0,base=new Date(st.start+"T12:00:00");
+ for(var w=0;w<12;w++){
+  var th=T[st.lvl][w],bil=th==="B",name=bil?"Bilan du mois":th,dt=new Date(base);dt.setDate(base.getDate()+7*w);
+  var c=0,li="";
+  S.forEach(function(x,i){var k=w+"-"+i,on=st.done[k];tot++;if(on){ok++;c++;mins+=x.m}
+   li+='<li><label><input type="checkbox" data-k="'+k+'"'+(on?" checked":"")+'><span><em>'+x.t+" · "+x.m+' min</em><small>'+(bil?x.b:x.d(name.toLowerCase()))+"</small></span></label></li>"});
+  h+='<details id="s'+w+'" class="week'+(bil?" bilan":"")+'" data-w="'+w+'"'+(op[w]!==undefined?(op[w]?" open":""):(w===firstOpen()?" open":""))+'><summary><h2>Semaine '+(w+1)+" : "+name+"</h2><small>du "+fmt(dt)+" · "+c+"/3</small></summary><ul>"+li+(LES[w]?'<li><a href="'+LES[w]+'" target="_blank" rel="noopener">Ouvrir le cours de la semaine '+(w+1)+'</a></li>':"")+"</ul></details>";
+  f+='<a href="#s'+w+'" title="Semaine '+(w+1)+'" class="'+(c===3?"done":"")+'"><i style="height:'+(c/3*100)+'%"></i></a>';
+ }
+ $("weeks").innerHTML=h;$("frise").innerHTML=f;
+ $("stat").innerHTML="<b>"+ok+" séances sur "+tot+"</b> terminées, soit "+Math.floor(mins/60)+" h "+("0"+mins%60).slice(-2)+" d’apprentissage de <b>"+(st.lang||"votre langue").toLowerCase()+"</b>.";
+}
+function firstOpen(){for(var w=0;w<12;w++)for(var i=0;i<3;i++)if(!st.done[w+"-"+i])return w;return 11}
+$("weeks").addEventListener("change",function(e){var k=e.target.getAttribute("data-k");if(!k)return;
+ var d=e.target.closest("details");op[d.getAttribute("data-w")]=true;
+ if(e.target.checked)st.done[k]=1;else delete st.done[k];save();render()});
+$("weeks").addEventListener("toggle",function(e){op[e.target.getAttribute("data-w")]=e.target.open},true);
+$("lang").oninput=function(){st.lang=this.value;save();render()};
+$("lvl").onchange=function(){st.lvl=this.value;save();render()};
+$("start").onchange=function(){if(this.value){st.start=this.value;save();render()}};
+$("reset").onclick=function(){st.done={};op={};save();render()};
+render();
 </script>
 <script>document.addEventListener("click",function(e){var d=document.querySelector(".dd");if(d&&!d.contains(e.target))d.removeAttribute("open")});document.addEventListener("keydown",function(e){var d=document.querySelector(".dd");if(e.key==="Escape"&&d)d.removeAttribute("open")});</script>
 </body>
